@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- TODO: Write a meta description for this page -->
+    <meta name="description" content="">
+    <title>Contact Us | Games Studio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header">
+       <img class2="top2" src="images/Logo.png" height="35" width="35">
+		<a href="index.html" class="logo">Games Studio</a>
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="games.html">Games</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===================== MAIN CONTENT ===================== -->
+    <main>
+
+        <!-- SECTION 1: PAGE BANNER
+             Ideas:
+             - A page heading, e.g. "Get in Touch"
+             - A friendly sentence explaining why people might contact you
+        -->
+        <section class="page-banner">
+            <h1><!-- Page heading --></h1>
+            <p><!-- Intro sentence --></p>
+        </section>
+
+        <!-- SECTION 2: CONTACT FORM  (REQUIRED BY THE BRIEF)
+             The form's action sends the user to thank-you.html when submitted.
+
+             Suggested fields:
+             - Full name (text, required)
+             - Email address (email, required)
+             - Phone number (tel, optional)
+             - Reason for contact (select: General enquiry, Events, Join the community, Feedback)
+             - Favourite platform (radio buttons: PC, PlayStation, Xbox, Switch, Mobile)
+             - Message (textarea, required)
+             - Newsletter sign-up (checkbox)
+             - Submit and Reset buttons
+
+             Remember:
+             - Every input needs a <label> with a matching for="" and id=""
+             - Use the "required" attribute and the correct input types for validation
+             - Use placeholder text to help the user
+             - Group related fields with <fieldset> and <legend>
+        -->
+        <section class="contact-form">
+            <h2><!-- Section heading --></h2>
+
+            <form action="thank-you.html" method="get">
+
+                <!-- Example field: copy this pattern for the others -->
+                <label for="name">Full name</label>
+                <input type="text" id="name" name="name" required>
+				<div>                            </div>
+				<label for="Email">Email Address</label>
+                <input type="text" id="Email" name="name" required>
+				<div></div>
+                 <label for="Enquiry">Enquiry</label>
+				<input type="text" id="Enquiry" name="name" required>
+                <!-- More fields here... -->
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+
+        <!-- SECTION 3: OTHER WAYS TO CONTACT US
+             Ideas:
+             - Email address, phone number, opening hours
+             - Social media links (Discord, X, Instagram, Twitch, YouTube)
+             - Address and an embedded map (optional)
+        -->
+        <section class="contact-info">
+            <h2><!-- Section heading --></h2>
+            <!-- Contact details go here -->
+        </section>
+
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <p>&copy; 2026 Games Studio</p>
+    </footer>
+
+</body>
+</html>
