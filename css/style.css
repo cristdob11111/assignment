@@ -1,0 +1,350 @@
+/* ==========================================================
+   GAMES STUDIO - MAIN STYLESHEET
+   One stylesheet is linked to every page.
+   The header, navigation and footer have a simple starting
+   style. Fill in the rest. You decide how to lay things out.
+   ========================================================== */
+
+
+/* ----------------------------------------------------------
+   1. BASE STYLE - This will be the style for all these elements (images, headers etc)
+   ---------------------------------------------------------- */
+* {
+
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    /* TODO: background colour, text colour, line-height */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h1, h2, h3 {
+    /* TODO: heading font, colours, sizes */
+}
+
+a {
+    /* TODO: link colour, remove/keep underline */
+}
+
+
+/* ----------------------------------------------------------
+   2. HEADER & LOGO
+   ---------------------------------------------------------- */
+.site-header {
+    background-color: #1a1a2e;
+    padding: 15px 30px;
+    border-bottom: 4px solid #e94560;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 1.6em;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+/* ----------------------------------------------------------
+   3. NAVIGATION
+   Think about: how the logo and links line up in the header,
+   and how the nav should look on a small screen.
+   ---------------------------------------------------------- */
+.main-nav ul {
+    list-style: none;
+    margin: 10px 0 0 0;
+    padding: 0;
+}
+
+.main-nav li {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.main-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+}
+
+.main-nav a.active {
+    background-color: #e94560;
+}
+
+
+/* ----------------------------------------------------------
+   4. SHARED PAGE SECTIONS - figure out how you want the elements in your pages to sit. Use flexbox and grid to layout your pages.
+   ---------------------------------------------------------- */
+main {
+    /* TODO: maximum width, centring, padding */
+}
+
+section {
+    /* TODO: spacing between sections */
+}
+
+.hero,
+.page-banner {
+    /* TODO: background image, height, text alignment */
+}
+
+
+/* ----------------------------------------------------------
+   5. BUTTONS / CALL TO ACTION
+   ---------------------------------------------------------- */
+.button {
+    /* TODO */
+}
+
+
+/* ----------------------------------------------------------
+   6. CARDS (games, events, team, features)
+   Think about: how cards sit side by side on a large screen
+   and stack on a small screen.
+   ---------------------------------------------------------- */
+.game-card,
+.event-card {
+    /* TODO: background, border, rounded corners, padding, shadow */
+}
+
+
+/* ----------------------------------------------------------
+   7. TABLES (comparison / schedule)
+   ---------------------------------------------------------- */
+
+/* You can use a grid instead also. */
+table {
+    /* TODO */
+}
+
+th,
+td {
+    /* TODO */
+}
+
+
+/* ----------------------------------------------------------
+   8. CONTACT FORM
+   ---------------------------------------------------------- */
+form {
+    /* TODO */
+}
+
+label {
+    /* TODO */
+}
+
+input,
+select,
+textarea {
+    /* TODO: width, padding, border, font */
+}
+
+button {
+    /* TODO */
+}
+
+
+/* ----------------------------------------------------------
+   9. THANK YOU PAGE
+   ---------------------------------------------------------- */
+.thank-you {
+    /* TODO */
+}
+
+
+/* ----------------------------------------------------------
+   10. FOOTER
+   ---------------------------------------------------------- */
+.site-footer {
+    background-color: #1a1a2e;
+    color: #cccccc;
+    align-content: center;
+	align-items: center;
+	text-align: center;
+    padding: 25px 30px;
+    border-top: 4px solid #e94560;
+    margin-top: 40px;
+}
+
+.site-footer p {
+	
+    margin: 0;
+    font-size: 0.9em;
+}
+
+
+#GamesPP {
+   color: Red;	
+   font: bold;
+  justify-content: center;
+  align-items: center;
+}
+
+#imagespopular {
+	display: flex;
+	gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+main {
+	
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+	display: flex;
+  justify-content: center;
+  align-items: center;
+}
+p {
+	display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div {
+	display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+fig {
+	display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#date {
+	font: bold;
+	font: italic ;
+	color: red;
+}
+
+.popular-games {
+text-align: center;
+padding: 50px 6%;
+}
+
+.popular-games h2 {
+    display: block;
+    text-align: center;
+    font-size: 42px;
+    color: red;
+}
+
+.games {
+display: flex;
+flex-direction: row;
+gap: 30px;
+margin: 0 0 0;
+}
+
+.game-thing {
+    background-color: #1c1c2b;
+    text-align: left;
+    border-radius: 12px;
+}
+
+.game-thing img {
+    width: 200px;
+    height: 200px;
+    display: block;
+}
+
+.game-card h3 {
+   color: #a78bfa;
+   font-size: 22px;
+   margin-bottom: 12px;
+}
+
+.game-card p {
+    color: #d0d0da;
+    font-size: 14px;
+}
+
+.popular-games .button {
+    display: inline-block;
+    background-color: #8b5cf6;
+    color:white;
+
+}
+
+.popular-games .button:hover {
+    background-color: #7040d9;
+}
+
+#terms {
+    font-size: 50;
+}
+
+#copyright {
+    text-align: left;
+}
+
+article {
+	bakround-color: grey;
+	color: grey;
+	width: 200px;
+	
+	
+}
+
+
+.top {
+	align-items: center;
+	text-align: center;
+}
+
+.top2 {
+	align-items: center;
+	text-align: center;
+}
+
+.site-header {
+		align-items: center;
+	text-align: center;
+}
+
+.footer-links {
+	text-decoration: underline;
+	text-decoration-color: gray;
+	color: white;
+}
+#BackToTopButton {
+	color: aqua;
+	align-items: right;
+	text-align: right;
+	text-decoration: none;
+	font-size: 25px;
+	  border-radius: 25px;
+  background-color: #73AD21;
+  padding: 10px;
+  width: 150px;
+  height: 20px;
+}
+
+#BackToTopButtonDiv {
+	align-items: right;
+	text-align: right;
+	align-content: right;
+}
+.footer-links-center {
+	align-items:center;
+}
